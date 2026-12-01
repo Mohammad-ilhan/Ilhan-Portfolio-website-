@@ -74,50 +74,6 @@
   }
 
   /**
-   * Scroll top button
-   */
-  let scrollTop = document.querySelector('.scroll-top');
-
-  function toggleScrollTop() {
-    if (scrollTop) {
-      window.scrollY > 100 ? scrollTop.classList.add('active') : scrollTop.classList.remove('active');
-    }
-  }
-  scrollTop.addEventListener('click', (e) => {
-    e.preventDefault();
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
-    });
-  });
-
-  window.addEventListener('load', toggleScrollTop);
-  document.addEventListener('scroll', toggleScrollTop);
-
-  /**
-   * Top Scroll Progress Bar
-   */
-  function initScrollProgress() {
-    let progressBar = document.querySelector('.scroll-progress-bar');
-    if (!progressBar) {
-      progressBar = document.createElement('div');
-      progressBar.className = 'scroll-progress-bar';
-      document.body.prepend(progressBar);
-    }
-    function updateProgress() {
-      const winScroll = window.scrollY || document.documentElement.scrollTop;
-      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      if (height > 0) {
-        const scrolled = (winScroll / height) * 100;
-        progressBar.style.width = scrolled + '%';
-      }
-    }
-    window.addEventListener('scroll', updateProgress, { passive: true });
-    updateProgress();
-  }
-  window.addEventListener('load', initScrollProgress);
-
-  /**
    * Animation on scroll function and init
    */
   function aosInit() {
