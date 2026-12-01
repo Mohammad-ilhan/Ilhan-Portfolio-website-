@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>About - Mohammad Ilhan | Aspiring Machine Learning Engineer &amp; Full Stack Developer</title>
+  <meta name="description" content="Learn about Mohammad Ilhan - an Aspiring Machine Learning Engineer with hands-on experience in building RAG-based AI systems, intelligent chatbots, and scalable web solutions.">
+  <meta name="keywords" content="Mohammad Ilhan, About, Machine Learning Engineer, RAG, AI Developer, Python, JECRC University, Full Stack Developer">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* Profile image polish */
+    .about img {
+      border-radius: 12px;
+      box-shadow: 0 16px 48px rgba(52, 183, 167, 0.14), 0 4px 16px rgba(0,0,0,0.08);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .about img:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 24px 60px rgba(52, 183, 167, 0.2), 0 8px 24px rgba(0,0,0,0.1);
+    }
+
+    /* Heading */
+    .about .content h2 {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    /* Story paragraphs */
+    .about .content .story-lead {
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: color-mix(in srgb, var(--default-color), transparent 8%);
+      border-left: 3px solid var(--accent-color);
+      padding-left: 16px;
+      margin: 20px 0;
+      font-style: italic;
+    }
+    .about .content .story-body {
+      font-size: 14.5px;
+      line-height: 1.85;
+      color: color-mix(in srgb, var(--default-color), transparent 12%);
+      margin-bottom: 16px;
+    }
+
+    /* "What drives me" bullet points — clean, no boxes */
+    .about .content .drives-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .about .content .drives-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: color-mix(in srgb, var(--default-color), transparent 10%);
+    }
+    .about .content .drives-list li i {
+      color: var(--accent-color);
+      font-size: 16px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    .about .content .drives-list li strong {
+      color: var(--heading-color);
+    }
+
+    /* Availability line */
+    .avail-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #16a34a;
+      margin-top: 20px;
+    }
+    .avail-line::before {
+      content: '';
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #16a34a;
+      flex-shrink: 0;
+      animation: blink-dot 2s infinite;
+    }
+    @keyframes blink-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    /* Skills progress bar upgrade */
+    .skills .progress-bar-wrap { border-radius: 6px; overflow: hidden; }
+    .skills .progress-bar {
+      border-radius: 6px;
+      background: linear-gradient(90deg, var(--accent-color), color-mix(in srgb, var(--accent-color) 70%, #6c63ff));
+    }
+    .skills .progress .skill { font-size: 13.5px; }
+
+    /* Stats hover lift */
+    .stats .stats-item {
+      border-radius: 12px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .stats .stats-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 32px rgba(52, 183, 167, 0.12);
+    }
+    .stats .stats-item span { color: var(--accent-color); }
+  </style>
+
+  <!-- =======================================================
+  * Template Name: Kelly
+  * Template URL: https://bootstrapmade.com/kelly-free-bootstrap-cv-resume-html-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="about-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename">Ilhan</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="#" class="twitter" target="_blank"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="github" target="_blank"><i class="bi bi-github"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 justify-content-center">
+
+          <div class="col-lg-4">
+            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="Mohammad Ilhan">
+          </div>
+
+          <div class="col-lg-8 content">
+            <h2>AI &amp; Machine Learning Engineer &bull; Full Stack Developer</h2>
+
+            <p class="story-lead">
+              I'm someone who gets genuinely excited when a machine learns something &mdash; and equally excited when a website loads in under a second. That rare overlap between <strong>AI thinking</strong> and <strong>product craftsmanship</strong> is what defines how I work and why clients keep coming back.
+            </p>
+
+            <ul class="drives-list">
+              <li>
+                <i class="bi bi-arrow-right-circle-fill"></i>
+                <span>I think in systems, not just features &mdash; every solution I build is designed to scale and adapt</span>
+              </li>
+              <li>
+                <i class="bi bi-arrow-right-circle-fill"></i>
+                <span>I close the gap between data science and real product &mdash; from model to deployment, end-to-end</span>
+              </li>
+              <li>
+                <i class="bi bi-arrow-right-circle-fill"></i>
+                <span>Speed and clarity matter to me as much as functionality &mdash; clean interfaces, fast performance, zero fluff</span>
+              </li>
+              <li>
+                <i class="bi bi-arrow-right-circle-fill"></i>
+                <span>I communicate like a human, not a spec sheet &mdash; clients always know what's happening and why</span>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3 flex-wrap mt-3 pt-1">
+              <span class="avail-line" style="margin-top: 0;">Open to freelance &amp; full-time opportunities</span>
+              <a href="contact.html" style="font-size: 13.5px; font-weight: 700; color: var(--accent-color); text-decoration: underline; margin-left: auto;">Request a Project Audit &rarr;</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row skills-content skills-animation">
+
+          <div class="col-lg-6">
+            <div class="progress">
+              <span class="skill"><span>Full Stack Web Development</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill"><span>WordPress &amp; Shopify Development</span> <i class="val">95%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill"><span>UI/UX Design</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="progress">
+              <span class="skill"><span>Meta &amp; Google Ads</span> <i class="val">88%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill"><span>CRM &amp; Automation</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill"><span>Machine Learning / Python</span> <i class="val">75%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>By the Numbers</h2>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="45" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="80" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Projects Delivered</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Years of Experience</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Services Offered</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Stats Section -->
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Mohammad Ilhan</strong> <span>All Rights Reserved<br></span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="#" target="_blank"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="#" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="#" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="#" target="_blank"><i class="bi bi-github"></i></a>
+      </div>
+      <div class="credits"></div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

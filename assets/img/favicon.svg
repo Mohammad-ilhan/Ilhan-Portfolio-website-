@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14ffe9"/>
+      <stop offset="50%" stop-color="#34b7a7"/>
+      <stop offset="100%" stop-color="#20c997"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)" stroke="url(#tealGrad)" stroke-width="2.5"/>
+
+  <!-- Subtle Inner Tech Ring -->
+  <rect x="7" y="7" width="50" height="50" rx="12" fill="none" stroke="#34b7a7" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Geometric 'MI' Monogram -->
+  <!-- M -->
+  <path d="M15 44V21h4.6l7.4 12.2L34.4 21H39v23h-4.6V29.6l-6.4 10.4h-2L19.6 29.6V44H15z" fill="#ffffff"/>
+  <!-- I (Signature Teal) -->
+  <rect x="44" y="21" width="5" height="23" rx="1.5" fill="url(#tealGrad)"/>
+
+  <!-- AI Neural Spark Node -->
+  <circle cx="46.5" cy="14.5" r="3.2" fill="#14ffe9"/>
+</svg>

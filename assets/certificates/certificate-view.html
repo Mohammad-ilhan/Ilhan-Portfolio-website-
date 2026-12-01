@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Columbia University - Machine Learning Certificate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: 'Montserrat', sans-serif;
+      color: #1e293b;
+    }
+    .cert-container {
+      position: relative;
+      background: #ffffff;
+      width: 100%;
+      max-width: 860px;
+      padding: 50px 60px;
+      border-radius: 8px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+      border: 12px double #1e3a8a;
+      text-align: center;
+      background-image: radial-gradient(#e2e8f0 0.8px, transparent 0.8px);
+      background-size: 24px 24px;
+    }
+    .cert-corner {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      border: 3px solid #d97706;
+    }
+    .top-left { top: 10px; left: 10px; border-right: none; border-bottom: none; }
+    .top-right { top: 10px; right: 10px; border-left: none; border-bottom: none; }
+    .bottom-left { bottom: 10px; left: 10px; border-right: none; border-top: none; }
+    .bottom-right { bottom: 10px; right: 10px; border-left: none; border-top: none; }
+    
+    .univ-name {
+      font-family: 'Cinzel', serif;
+      font-size: 32px;
+      letter-spacing: 4px;
+      color: #1e3a8a;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .cert-subtitle {
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #64748b;
+      margin-bottom: 24px;
+    }
+    .cert-awarded {
+      font-size: 15px;
+      font-style: italic;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+    .recipient-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      color: #0f172a;
+      font-weight: 600;
+      font-style: italic;
+      border-bottom: 2px solid #cbd5e1;
+      display: inline-block;
+      padding: 0 40px 8px;
+      margin-bottom: 20px;
+    }
+    .cert-desc {
+      font-size: 15px;
+      color: #334155;
+      line-height: 1.7;
+      max-width: 680px;
+      margin: 0 auto 30px;
+    }
+    .badges-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 35px;
+    }
+    .badge-pill {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .footer-signatures {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+    }
+    .sig-block {
+      text-align: center;
+    }
+    .sig-title {
+      font-size: 12px;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+    .sig-name {
+      font-weight: 600;
+      font-size: 14px;
+      color: #1e293b;
+    }
+    .actions-bar {
+      margin-top: 24px;
+      display: flex;
+      gap: 16px;
+    }
+    .btn-act {
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .btn-act:hover {
+      background: #1d4ed8;
+    }
+    .btn-back {
+      background: #334155;
+      color: white;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cert-container">
+    <div class="cert-corner top-left"></div>
+    <div class="cert-corner top-right"></div>
+    <div class="cert-corner bottom-left"></div>
+    <div class="cert-corner bottom-right"></div>
+
+    <div class="univ-name">Columbia University</div>
+    <div class="cert-subtitle">Columbia+ &bull; Executive Education &bull; Professional Certification</div>
+
+    <p class="cert-awarded">This is to certify that</p>
+    <div class="recipient-name">Mohammad Ilhan</div>
+
+    <p class="cert-desc">
+      has successfully completed the comprehensive certification in <strong>Machine Learning I</strong>, demonstrating verified competence in Linear Regression & Classification, Clustering & Dimensionality Reduction, Mathematical Foundations of ML, Data Analysis & Manipulation, and hands-on ML Coding Projects.
+    </p>
+
+    <div class="badges-row">
+      <span class="badge-pill">Linear Regression & Classification</span>
+      <span class="badge-pill">Clustering & Dimensionality Reduction</span>
+      <span class="badge-pill">Mathematical Foundations of ML</span>
+      <span class="badge-pill">Data Analysis & Manipulation</span>
+      <span class="badge-pill">ML Coding Projects</span>
+    </div>
+
+    <div class="footer-signatures">
+      <div class="sig-block">
+        <div class="sig-name">Columbia+ &bull; Columbia University</div>
+        <div class="sig-title">Accredible Verified Digital Credential</div>
+      </div>
+      <div class="sig-block">
+        <div class="sig-name">Issued August 16, 2025</div>
+        <div class="sig-title">Credential ID: 158329704</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="actions-bar">
+    <a href="https://badges.plus.columbia.edu/3e9a4e74-1453-4fce-9a6e-2b6e8aaf7a05#acc.HC1Izu2n" target="_blank" class="btn-act">&#10003; Verify on Official Columbia Portal</a>
+    <a href="javascript:window.print()" class="btn-back">&#128438; Print / Save</a>
+    <a href="../../resume.html" class="btn-back">&larr; Back to Resume</a>
+  </div>
+
+</body>
+</html>
