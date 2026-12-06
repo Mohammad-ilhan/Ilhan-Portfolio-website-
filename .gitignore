@@ -1,0 +1,9 @@
+# Environment Variables (NEVER commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+*.log

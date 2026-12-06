@@ -2734,3 +2734,50 @@ section,
 .ai-drawer-footer button:hover {
   transform: scale(1.06);
 }
+
+/*--------------------------------------------------------------
+# Global Mobile & Tablet Responsiveness Polish
+--------------------------------------------------------------*/
+@media (max-width: 768px) {
+  .modern-tech-hero {
+    padding: 80px 0 50px;
+  }
+  .hero-brain-stage {
+    height: 380px;
+  }
+  .hero-cta-group {
+    justify-content: center;
+  }
+  .project-card-body {
+    padding: 18px 16px 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-brain-stage {
+    height: 340px;
+  }
+  .ilhan-ai-fab {
+    right: 16px;
+    bottom: 16px;
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+  .ilhan-ai-drawer {
+    right: 12px;
+    left: 12px;
+    bottom: 14px;
+    width: auto;
+    max-width: none;
+    height: 76vh;
+    max-height: calc(100vh - 28px);
+  }
+  .project-card-footer {
+    flex-wrap: wrap;
+  }
+  .btn-card-copy,
+  .btn-card-visit {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}

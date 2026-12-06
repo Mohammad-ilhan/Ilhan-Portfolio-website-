@@ -118,7 +118,9 @@
           </div>
 
           <div class="col-lg-7">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+            <form id="portfolio-contact-form" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <!-- Honeypot anti-spam field -->
+              <input type="checkbox" name="botcheck" id="botcheck-field" style="display: none;" tabindex="-1" autocomplete="off">
               <div class="row gy-4">
 
                 <div class="col-md-6">
@@ -142,7 +144,7 @@
                 </div>
 
                 <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
+                  <div class="loading">Sending your message...</div>
                   <div class="error-message"></div>
                   <div class="sent-message">Your message has been sent. Thank you!</div>
 
@@ -185,7 +187,6 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
@@ -193,6 +194,60 @@
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Secure Contact Form Handler -->
+  <script>
+    (function () {
+      const form = document.getElementById('portfolio-contact-form');
+      if (!form) return;
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const loading = form.querySelector('.loading');
+        const errorBox = form.querySelector('.error-message');
+        const sentBox = form.querySelector('.sent-message');
+        const submitBtn = form.querySelector('button[type="submit"]');
+
+        loading.classList.add('d-block');
+        errorBox.classList.remove('d-block');
+        sentBox.classList.remove('d-block');
+        submitBtn.disabled = true;
+
+        const payload = {
+          name: document.getElementById('name-field').value.trim(),
+          email: document.getElementById('email-field').value.trim(),
+          subject: document.getElementById('subject-field').value.trim(),
+          message: document.getElementById('message-field').value.trim(),
+          botcheck: document.getElementById('botcheck-field').checked,
+          source: 'Contact Page Form'
+        };
+
+        try {
+          const res = await fetch('/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          const data = await res.json();
+          loading.classList.remove('d-block');
+
+          if (res.ok && data.success) {
+            sentBox.classList.add('d-block');
+            form.reset();
+          } else {
+            errorBox.textContent = data.message || 'Unable to send message. Please try again or email mohammadilhan345@gmail.com.';
+            errorBox.classList.add('d-block');
+          }
+        } catch (err) {
+          loading.classList.remove('d-block');
+          errorBox.textContent = 'Network error. Please email mohammadilhan345@gmail.com directly.';
+          errorBox.classList.add('d-block');
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+    })();
+  </script>
 
   <!-- Inbuilt Smart AI Assistant -->
   <script src="assets/js/ai-assistant.js"></script>

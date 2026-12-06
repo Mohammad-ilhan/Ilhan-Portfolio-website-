@@ -175,17 +175,18 @@
 
   function submitBookingToBackend(data) {
     try {
-      const formData = new FormData();
-      formData.append('name', data.name);
-      formData.append('email', data.email);
-      formData.append('subject', 'AI Assistant Call / Free Audit Request');
-      formData.append('message', data.details);
-
-      fetch('forms/contact.php', {
+      fetch('/api/contact', {
         method: 'POST',
-        body: formData
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name: data.name,
+          email: data.email,
+          subject: 'AI Assistant Call / Free Audit Request',
+          message: data.details,
+          source: 'AI Assistant In-Chat Booking'
+        })
       }).catch(function () {
-        // Silent fallback when running on static hosting without PHP
+        // Silent fallback on local static server without /api/contact
       });
 
       const saved = JSON.parse(localStorage.getItem('ilhan_booking_requests') || '[]');
