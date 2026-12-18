@@ -214,16 +214,17 @@
         submitBtn.disabled = true;
 
         const payload = {
+          access_key: 'e16b8a18-b90c-49a7-9a65-0c07ffad19cd',
           name: document.getElementById('name-field').value.trim(),
           email: document.getElementById('email-field').value.trim(),
-          subject: document.getElementById('subject-field').value.trim(),
+          subject: '[Ilhan Portfolio] ' + document.getElementById('subject-field').value.trim(),
+          from_name: document.getElementById('name-field').value.trim() + ' (Contact Page)',
           message: document.getElementById('message-field').value.trim(),
-          botcheck: document.getElementById('botcheck-field').checked,
-          source: 'Contact Page Form'
+          botcheck: document.getElementById('botcheck-field').checked
         };
 
         try {
-          const res = await fetch('/api/contact', {
+          const res = await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify(payload)

@@ -175,18 +175,19 @@
 
   function submitBookingToBackend(data) {
     try {
-      fetch('/api/contact', {
+      fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
+          access_key: 'e16b8a18-b90c-49a7-9a65-0c07ffad19cd',
           name: data.name,
           email: data.email,
-          subject: 'AI Assistant Call / Free Audit Request',
-          message: data.details,
-          source: 'AI Assistant In-Chat Booking'
+          subject: '[Ilhan Portfolio] AI Assistant Call / Free Audit Request',
+          from_name: data.name + ' (AI Assistant)',
+          message: 'Contact: ' + data.email + '\n\nRequirement:\n' + data.details
         })
       }).catch(function () {
-        // Silent fallback on local static server without /api/contact
+        // Ignore network errors
       });
 
       const saved = JSON.parse(localStorage.getItem('ilhan_booking_requests') || '[]');
